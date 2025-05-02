@@ -1,0 +1,21 @@
+body.dark {
+    background-color: #121212;
+    color: white;
+  }
+  
+  h1 {
+    color: white;
+  }
+  
+  button {
+    padding: 10px;
+    background-color: #333;
+    color: white;
+    border: none;
+    cursor: pointer;
+  }
+  
+  button:hover {
+    background-color: #444;
+  }
+  
